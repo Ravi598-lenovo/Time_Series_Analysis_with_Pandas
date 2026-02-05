@@ -45,7 +45,7 @@ The dataset is loaded directly from a Python library, so **no manual download is
 - *Pandas*
 - *NumPy*
 - *Statsmodels*
-- *Jupyter Notebook / Google Colab*
+- *Jupyter Notebook / VS Code*
 
 ---
 
@@ -95,4 +95,4 @@ By completing this project, you will learn:
 ### Option 2: Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/pandas-time-series-analysis.git
+   git clone https://github.com/Ravi598-lenovo/Time_Series_Analysis_with_Pandas.git
